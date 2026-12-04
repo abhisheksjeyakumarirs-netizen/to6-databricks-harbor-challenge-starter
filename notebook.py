@@ -377,6 +377,7 @@ def pushes(model, X_train: pd.DataFrame, X_return: pd.DataFrame, *, change_label
         raise ValueError("Supply a binary classifier and set change_label to the class that means change.")
     change_index = classes.index(change_label)
 
+    #if condition to check background and row variables
     background, row = X_train, X_return
     if steps and len(steps) > 1:
         preprocessing = model[:-1]

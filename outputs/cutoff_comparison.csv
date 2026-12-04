@@ -1,0 +1,5 @@
+candidate,cutoff,flagged,tn,fp,fn,tp,precision,recall,accuracy
+harbor_logreg,capacity (4/100),40,889,16,71,24,0.6,0.25263157894736843,0.913
+harbor_logreg,stricter final (3/100),30,895,10,75,20,0.6666666666666666,0.21052631578947367,0.915
+harbor_tree,capacity (4/100),40,887,18,73,22,0.55,0.23157894736842105,0.909
+harbor_tree,stricter final (3/100),30,892,13,78,17,0.5666666666666667,0.17894736842105263,0.909
